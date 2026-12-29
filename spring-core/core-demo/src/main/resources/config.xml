@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+		https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+
+    <bean id="engine1" class="com.learncodewithdurgesh.cardemo.Engine"/>
+
+    <bean id="safaricar1" class="com.learncodewithdurgesh.cardemo.CarTataSafari">
+        <property name="engine" ref="engine1" />
+    </bean>
+
+    <bean id="notificationSender" class="com.learncodewithdurgesh.emaildemo.SmsSender" />
+    <bean id="emailService" class="com.learncodewithdurgesh.emaildemo.EmailService">
+        <property name="notificationSender" ref="notificationSender" />
+    </bean>
+
+    <!--    define your beans-->
+    <!--    which bean is depending on which beans-->
+
+
+</beans>

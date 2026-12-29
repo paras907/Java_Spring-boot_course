@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+    		https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<bean id="accountRepository" class="com.learncodewithdurgesh.repository.InMemoryAccountRepository" />
+	<bean id="notificationService" class="com.learncodewithdurgesh.notification.ConsoleNotificationService"  />
+
+    <bean id="bankingService" class="com.learncodewithdurgesh.service.BankService" >
+        <constructor-arg ref="accountRepository"/>
+        <constructor-arg ref="notificationService"/>
+    </bean>
+
+
+    <bean id="bankingConsole" class="com.learncodewithdurgesh.ui.BankingConsole">
+        <constructor-arg ref="bankingService"/>
+    </bean>
+
+</beans>
