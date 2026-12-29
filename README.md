@@ -2,6 +2,13 @@
 
 A structured collection of hands-on practice code, architectural demos, and mini-projects built while following the **Learn Code With Durgesh** Spring Boot course. This repository documents my step-by-step progression from Core Java HTTP networking and Spring IoC internals to Maven multi-module setups, Proxies, Aspect-Oriented Programming (AOP), and Spring Boot.
 
+
+![Java](https://shields.io)
+![Spring Boot](https://shields.io)
+![Maven](https://shields.io)
+![Status](https://shields.io)
+
+
 ---
 
 ## 📂 Repository Directory Structure
