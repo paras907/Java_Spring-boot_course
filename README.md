@@ -4,6 +4,7 @@ A structured collection of hands-on practice code, architectural demos, and mini
 
 ![Java](https://shields.io)
 ![Spring Boot](https://shields.io)
+![MySQL](https://shields.io)
 ![Maven](https://shields.io)
 ![Status](https://shields.io)
 
@@ -21,7 +22,8 @@ Java_Spring-boot_course/
 │   └── smart-banking-app/          # Console banking mini-project combining Spring Core concepts
 ├── demo-maven-parent-project/      # Multi-module Maven architecture (parent, core, apis)
 ├── demo-boot/                      # Spring Boot foundational setup & starter practice
-└── spring-boot-1st/                # Coder Army Lectures 9–10: @Value properties & CommandLineRunner
+├── spring-boot-1st/                # Coder Army Lectures 9–10: @Value properties & CommandLineRunner
+└── crudSpringBootDemo/             # REST API & Spring Data JPA CRUD operations with MySQL (soft delete)
 ```
 
 ---
@@ -38,6 +40,7 @@ Java_Spring-boot_course/
 | **`demo-maven-parent-project/`** | Multi-Module Maven | Parent-child `pom.xml` dependency management separating domain models (`core-project`) from REST controllers (`apis-project`). |
 | **`demo-boot/`** | Spring Boot Foundations | Spring Boot project bootstrapping, starter dependencies, auto-configuration, and `application.properties` setup. |
 | **`spring-boot-1st/`** | Properties & Startup Runners | *(Coder Army Lectures 9 & 10)* Externalizing configuration in `application.properties`, injecting values via `@Value` (`PaymentProperties`), and executing startup tasks with `CommandLineRunner` (`DemoRunner`) using constructor injection (`PaymentGateway`). |
+| **`crudSpringBootDemo/`** | REST APIs & Spring Data JPA | End-to-end CRUD operations with MySQL (`Student`, `StudentRepository`, `StudentService`, `StudentController`), `@GeneratedValue(strategy = GenerationType.IDENTITY)`, derived query methods for soft deletes (`findByIdAndIsDeletedFalse`), and Hibernate SQL logging (`ddl-auto=update`, `format_sql=true`). |
 
 ---
 
@@ -55,7 +58,8 @@ Java_Spring-boot_course/
 ### Prerequisites
 * **JDK 17** or higher installed
 * **Apache Maven** (or use the included `./mvnw` wrapper)
-* **IDE:** IntelliJ IDEA, Eclipse, or VS Code
+* **MySQL Server 8.0+** (required for crudSpringBootDemo)
+* **IDE & API Client:** IntelliJ IDEA (or VS Code / Eclipse) and Postman
 
 ### Setup & Execution
 
@@ -65,12 +69,22 @@ Java_Spring-boot_course/
    cd Java_Spring-boot_course
    ```
 
-2. **Navigate into any module folder:**
+2. **Database Setup (for `crudSpringBootDemo` only):**
+   Create a database in MySQL (e.g., `CREATE DATABASE student_crud_db;`) and update
+   `crudSpringBootDemo/src/main/resources/application.properties` with your local credentials:
+   ```properties
+   spring.datasource.url=jdbc:mysql://localhost:3306/student_crud_db
+   spring.datasource.username=root
+   spring.datasource.password=your_password
+   spring.jpa.hibernate.ddl-auto=update
+   ```
+
+4. **Navigate into any module folder:**
    ```bash
    cd spring-boot-1st
    ```
 
-3. **Run the module:**
+5. **Run the module:**
    * **For Spring Core / Console modules (`core-demo`, `proxy-aop`, `smart-banking-app`):**
      Open the folder in your IDE and run the class containing `public static void main(String[] args)`.
    * **For Spring Boot modules (`demo-boot`, `spring-boot-1st`):**
