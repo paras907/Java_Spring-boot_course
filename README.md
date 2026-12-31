@@ -2,11 +2,11 @@
 
 A structured collection of hands-on practice code, architectural demos, and mini-projects built while following the **Learn Code With Durgesh** and **Coder Army** Spring Boot courses. This repository documents my step-by-step progression from Core Java HTTP networking and Spring IoC internals to Maven multi-module setups, Proxies, Aspect-Oriented Programming (AOP), and Spring Boot configuration & startup runners.
 
-![Java](https://shields.io)
-![Spring Boot](https://shields.io)
-![MySQL](https://shields.io)
-![Maven](https://shields.io)
-![Status](https://shields.io)
+![Java](/badge/Java-17-orange?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](/badge/Spring_Boot-3.x-brightgreen?style=for-the-badge&logo=springboot&logoColor=white)
+![MySQL](/badge/MySQL-8.0-blue?style=for-the-badge&logo=mysql&logoColor=white)
+![Maven](/badge/Apache_Maven-red?style=for-the-badge&logo=apachemaven&logoColor=white)
+![Status](/badge/Status-Active-blueviolet?style=for-the-badge)
 
 ---
 
