@@ -12,6 +12,12 @@ A structured collection of hands-on practice code, architectural demos, and mini
 
 ## 📂 Repository Directory Structure
 
+# Java & Spring Boot Backend Engineering
+
+A structured hands-on repository covering Java backend fundamentals—from low-level HTTP servers and Spring Core internals to multi-module Maven builds, Spring Boot auto-configuration, and RESTful CRUD APIs with MySQL.
+
+## 📂 Repository Structure
+
 ```text
 Java_Spring-boot_course/
 ├── simple-server-core-java/        # Core Java low-level HTTP server (without frameworks)
@@ -22,8 +28,8 @@ Java_Spring-boot_course/
 │   └── smart-banking-app/          # Console banking mini-project combining Spring Core concepts
 ├── demo-maven-parent-project/      # Multi-module Maven architecture (parent, core, apis)
 ├── demo-boot/                      # Spring Boot foundational setup & starter practice
-├── spring-boot-1st/                # Coder Army Lectures 9–10: @Value properties & CommandLineRunner
-└── crudSpringBootDemo/             # REST API & Spring Data JPA CRUD operations with MySQL (soft delete)
+├── spring-boot-1st/                # Spring Boot Core, Auto-Configuration, @Value & Runners (Lectures 9–10)
+└── crudSpringBootDemo/             # REST API & Spring Data JPA CRUD with MySQL & soft delete (Lectures 11–13)
 ```
 
 ---
